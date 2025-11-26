@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 
 
-const LAUNCH_TIME = new Date("2026-12-31T23:59:59").getTime();
+const LAUNCH_TIME = Date.now() + 9 * 24 * 60 * 60 * 1000;
 
 const getTimeLeft = () => {
   const diff = LAUNCH_TIME - Date.now();
